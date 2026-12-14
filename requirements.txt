@@ -1,0 +1,4 @@
+aiohttp>=3.9
+aiofiles>=23.0
+aioconsole>=0.7
+prettytable>=3.9
